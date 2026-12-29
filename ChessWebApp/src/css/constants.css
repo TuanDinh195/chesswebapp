@@ -1,0 +1,12 @@
+:root {
+    --tile-size: 100px;
+    --light-tile: #f0d9b5;
+    --dark-tile: #b58863;
+    --background-color: #f0d9b5;
+}
+
+@media (max-width: 500px) {
+    :root {
+        --tile-size: 60px;
+    }
+}

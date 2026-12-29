@@ -1,0 +1,16 @@
+@import './constants.css';
+@import '../components/board/board.css';
+@import '../components/bits/Ranks.css';
+@import '../components/bits/Files.css';
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+}
+.App {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  background-color: var(--background-color);
+}
