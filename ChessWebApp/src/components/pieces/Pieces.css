@@ -1,0 +1,51 @@
+.pieces {
+    position:absolute;
+    left: calc(0.25 * var(--tile-size));
+    top: 0;
+    right: 0;
+    bottom: calc(0.25 * var(--tile-size));
+}
+
+.piece {
+    width: 12.5%;
+    height: 12.5%;
+    position: absolute;
+    background-size: 100%;
+}
+
+.piece.br {
+    background-image: url('../../assets/br.svg');
+}
+.piece.bk {
+    background-image: url('../../assets/bk.svg');
+}
+.piece.bb {
+    background-image: url('../../assets/bb.svg');
+}
+.piece.bq {
+    background-image: url('../../assets/bq.svg');
+}
+.piece.bp {
+    background-image: url('../../assets/bp.svg');
+}
+.piece.bn {
+    background-image: url('../../assets/bn.svg');
+}
+.piece.wr {
+    background-image: url('../../assets/wr.svg');
+}
+.piece.wn {
+    background-image: url('../../assets/wn.svg');
+}
+.piece.wb {
+    background-image: url('../../assets/wb.svg');
+}
+.piece.wq {
+    background-image: url('../../assets/wq.svg');
+}
+.piece.wp {
+    background-image: url('../../assets/wp.svg');
+}
+.piece.wk {
+    background-image: url('../../assets/wk.svg');
+}
